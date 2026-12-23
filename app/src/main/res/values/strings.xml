@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Chamak</string>
+    <string name="nav_reels">Reels</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_wallet">Wallet</string>
+    <string name="nav_profile">Profile</string>
+    <string name="local_mode_notice">Local Mode: Saved on this device</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="cd_chamak_logo">Chamak logo</string>
+</resources>

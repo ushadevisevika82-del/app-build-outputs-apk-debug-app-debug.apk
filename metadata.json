@@ -1,0 +1,6 @@
+{
+  "name": "Chamak",
+  "description": "Create your profile, chat with friends, share short videos, and track creator earnings in one social community app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
